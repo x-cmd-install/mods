@@ -37,7 +37,7 @@ Total: **5,565** lines of code across **45** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,521 · **Forks**: 234 · **Open issues**: 198 · **Contributors**: 56
+- **Stars**: 4,521 · **Forks**: 235 · **Open issues**: 198 · **Contributors**: 56
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **5,565** lines of code across **45** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-05 | 0 | 14 | 5 | 3 | 2 | 15 |
-| last720d | 2024-12-10 | 3 | 149 | 17 | 29 | 44 | 172 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 0 | 14 | 5 | 3 | 2 | 15 |
+| last720d | 2024-12-11 | 3 | 149 | 17 | 29 | 44 | 172 |
 
 ## Release assets
 
@@ -96,6 +96,16 @@ Total: **5,565** lines of code across **45** files in the top 5 languages.
 | [mods_1.8.1_x86.apk](https://github.com/charmbracelet/mods/releases/download/v1.8.1/mods_1.8.1_x86.apk) | 9.9 MiB | `other` |
 | [mods_1.8.1_x86_64.apk](https://github.com/charmbracelet/mods/releases/download/v1.8.1/mods_1.8.1_x86_64.apk) | 10.6 MiB | `other` |
 
+## Distribution status
+
+Reported by **19** distros on [repology.org](https://repology.org/project/mods). **14** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.8.1` | ✅ latest |
+| Nix unstable | `1.8.1` | ✅ latest |
+| Alpine edge | `1.8.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for mods lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mods` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +115,4 @@ Install metadata for mods lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T07:57:47Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:50:51Z._
