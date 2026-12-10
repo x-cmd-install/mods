@@ -1,13 +1,27 @@
-- repo: nix_stable_25_11
-  srcname: mods
+- repo: aosc
+  srcname: app-utils/mods
+  binname: mods
   visiblename: mods
   version: 1.8.1
-  origversion: null
+  origversion: 1.8.1-6
   status: newest
-  summary: AI on the command line
+  summary: CLI-based AI client
   maintainers:
-    - 7rat13@gmail.com
-    - carlos@becker.software
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
+- repo: aur
+  srcname: mods
+  binname: mods
+  visiblename: mods
+  version: 1.8.1
+  origversion: 1.8.1-1
+  status: newest
+  summary: AI for the command line, built for pipelines
+  maintainers:
+    - chrislane@aur
+    - toby@aur
+    - muesli@aur
   licenses:
     - MIT
 - repo: alpine_edge
@@ -34,32 +48,6 @@
   summary: AI for the command line, built for pipelines. (documentation)
   maintainers:
     - guy.godfroy@gugod.fr
-  licenses:
-    - MIT
-- repo: aosc
-  srcname: app-utils/mods
-  binname: mods
-  visiblename: mods
-  version: 1.8.1
-  origversion: 1.8.1-6
-  status: newest
-  summary: CLI-based AI client
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
-- repo: aur
-  srcname: mods
-  binname: mods
-  visiblename: mods
-  version: 1.8.1
-  origversion: 1.8.1-1
-  status: newest
-  summary: AI for the command line, built for pipelines
-  maintainers:
-    - chrislane@aur
-    - toby@aur
-    - muesli@aur
   licenses:
     - MIT
 - repo: aur
@@ -91,7 +79,7 @@
   binname: mods
   visiblename: sysutils/mods
   version: 1.8.1
-  origversion: 1.8.1_14
+  origversion: 1.8.1_15
   status: newest
   summary: AI for the command line, built for pipelines
   maintainers:
@@ -147,7 +135,30 @@
     - carlos@becker.software
   licenses:
     - MIT
+- repo: nix_stable_25_11
+  srcname: mods
+  visiblename: mods
+  version: 1.8.1
+  origversion: null
+  status: newest
+  summary: AI on the command line
+  maintainers:
+    - 7rat13@gmail.com
+    - carlos@becker.software
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
+  srcname: mods
+  visiblename: mods
+  version: 1.8.1
+  origversion: null
+  status: newest
+  summary: AI on the command line
+  maintainers:
+    - carlos@becker.software
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: mods
   visiblename: mods
   version: 1.8.1
