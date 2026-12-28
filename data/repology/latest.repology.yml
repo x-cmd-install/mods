@@ -1,27 +1,13 @@
-- repo: aosc
-  srcname: app-utils/mods
-  binname: mods
-  visiblename: mods
-  version: 1.8.1
-  origversion: 1.8.1-6
-  status: newest
-  summary: CLI-based AI client
+- repo: vaur
+  srcname: mods-git
+  binname: mods-git
+  visiblename: mods-git
+  version: 1.7.0.r28.g0e7d29c
+  origversion: 1.7.0.r28.g0e7d29c-1
+  status: rolling
+  summary: Render markdown on the CLI, with pizzazz!
   maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
-- repo: aur
-  srcname: mods
-  binname: mods
-  visiblename: mods
-  version: 1.8.1
-  origversion: 1.8.1-1
-  status: newest
-  summary: AI for the command line, built for pipelines
-  maintainers:
-    - chrislane@aur
-    - toby@aur
-    - muesli@aur
+    - olivertzeng@aur
   licenses:
     - MIT
 - repo: alpine_edge
@@ -48,6 +34,32 @@
   summary: AI for the command line, built for pipelines. (documentation)
   maintainers:
     - guy.godfroy@gugod.fr
+  licenses:
+    - MIT
+- repo: aosc
+  srcname: app-utils/mods
+  binname: mods
+  visiblename: mods
+  version: 1.8.1
+  origversion: 1.8.1-6
+  status: newest
+  summary: CLI-based AI client
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
+- repo: aur
+  srcname: mods
+  binname: mods
+  visiblename: mods
+  version: 1.8.1
+  origversion: 1.8.1-1
+  status: newest
+  summary: AI for the command line, built for pipelines
+  maintainers:
+    - chrislane@aur
+    - toby@aur
+    - muesli@aur
   licenses:
     - MIT
 - repo: aur
@@ -224,3 +236,29 @@
     - MIT
   categories:
     - extra/tool
+- repo: vaur
+  srcname: mods
+  binname: mods
+  visiblename: mods
+  version: 1.8.1
+  origversion: 1.8.1-1
+  status: newest
+  summary: AI for the command line, built for pipelines
+  maintainers:
+    - chrislane@aur
+    - toby@aur
+    - muesli@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: mods-bin
+  binname: mods-bin
+  visiblename: mods-bin
+  version: 1.8.1
+  origversion: 1.8.1-1
+  status: newest
+  summary: AI on the command line
+  maintainers:
+    - caarlos0@aur
+  licenses:
+    - MIT
